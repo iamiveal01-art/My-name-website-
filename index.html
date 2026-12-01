@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ইসলামিক গাইড - My Heart Website</title>
+<style>
+body{font-family:sans-serif;background:#f6fbf6;margin:0;color:#222}
+nav{background:#0a5c36;padding:10px;text-align:center;position:sticky;top:0;z-index:10}
+nav a{color:white;text-decoration:none;margin:5px;font-weight:bold;font-size:14px}
+header{background:#0a5c36;color:white;padding:25px 15px;text-align:center}
+.clock{background:#fff;color:#0a5c36;padding:10px;border-radius:12px;margin:15px auto;max-width:320px;font-weight:bold;font-size:20px}
+.card{background:white;margin:15px;padding:18px;border-radius:15px;box-shadow:0 2px 10px #ddd}
+h2{color:#0a5c36}
+table{width:100%;border-collapse:collapse} td{padding:10px;border-bottom:1px solid #eee}
+button{background:#d4af37;border:none;padding:10px 18px;border-radius:10px;font-weight:bold}
+.compass{width:180px;height:180px;border:4px solid #0a5c36;border-radius:50%;margin:10px auto;position:relative;background:#fffbe6}
+.kaaba{position:absolute;top:15px;left:50%;transform:translateX(-50%);font-size:35px}
+.needle{position:absolute;top:50%;left:50%;width:3px;height:70px;background:red;transform-origin:top;transform:translateX(-50%) rotate(-45deg)}
+.step{background:#f0f8f0;padding:12px;margin:8px 0;border-radius:10px;border-left:5px solid #0a5c36}
+</style>
+</head>
+<body>
+<nav>
+<a href="#home">হোম</a> <a href="#namaz">নামাজের সময়</a> <a href="#qibla">কিবলা</a> <a href="#quran">কুরআন</a> <a href="#shikha">নামাজ শিক্ষা</a> <a href="#dua">দোয়া</a>
+</nav>
+<header id="home">
+<h1>ইসলামিক গাইডে স্বাগতম</h1>
+<p>কুরআন, হাদিস ও নামাজের সময়সূচী</p>
+<div class="clock" id="clock">লোড হচ্ছে...</div>
+<p>My Heart Website | Ad Darb, Jizan</p>
+</header>
+
+<div class="card" id="namaz">
+<h2>🕌 নামাজের সময়সূচী - Ad Darb</h2>
+<table>
+<tr><td>ফজর</td><td><b>5:12 AM</b></td></tr>
+<tr><td>সূর্যোদয়</td><td><b>6:28 AM</b></td></tr>
+<tr><td>যোহর</td><td><b>12:15 PM</b></td></tr>
+<tr><td>আসর</td><td><b>3:35 PM</b></td></tr>
+<tr><td>মাগরিব</td><td><b>6:02 PM</b></td></tr>
+<tr><td>এশা</td><td><b>7:32 PM</b></td></tr>
+</table>
+</div>
+
+<div class="card" id="qibla">
+<h2>🧭 কিবলার দিক - কম্পাস</h2>
+<div class="compass"><div class="kaaba">🕋</div><div class="needle"></div><p style="text-align:center;padding-top:130px">উত্তর-পশ্চিম 315°</p></div>
+<p><b>Ad Darb থেকে কিবলা: উত্তর-পশ্চিম দিকে।</b><br>নামাজে দাঁড়ানোর সময় কাবার দিকে মুখ করুন। মক্কা থেকে দূরত্ব প্রায় 450 কিমি।</p>
+</div>
+
+<div class="card" id="quran">
+<h2>📖 কুরআন শুনুন</h2>
+<p><b>সূরা আল-ফাতিহা</b> - শুনতে Play চাপ দিন</p>
+<audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/1.mp3"></audio>
+<p><b>সূরা আল-ইখলাস</b></p>
+<audio controls src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/112.mp3"></audio>
+<p>بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ - পরম করুণাময় আল্লাহর নামে শুরু করছি।</p>
+</div>
+
+<div class="card" id="shikha">
+<h2>🙏 নামাজ শিক্ষা - কিভাবে নামাজ পড়বেন</h2>
+<div class="step"><b>১. ওযু:</b> হাত, মুখ, পা ধুয়ে পবিত্র হোন।</div>
+<div class="step"><b>২. নিয়ত:</b> মনে মনে নিয়ত করুন কোন নামাজ পড়ছেন।</div>
+<div class="step"><b>৩. তাকবির:</b> আল্লাহু আকবর বলে হাত বাঁধুন।</div>
+<div class="step"><b>৪. কিরাত:</b> সূরা ফাতিহা + অন্য সূরা পড়ুন।</div>
+<div class="step"><b>৫. রুকু:</b> কোমর ঝুঁকিয়ে বলুন - সুবহানা রাব্বিয়াল আজিম।</div>
+<div class="step"><b>৬. সিজদা:</b> কপাল মাটিতে রেখে বলুন - সুবহানা রাব্বিয়াল আ'লা।</div>
+<div class="step"><b>৭. তাশাহহুদ:</b> বসে আত্তাহিয়্যাতু পড়ুন।</div>
+<div class="step"><b>৮. সালাম:</b> ডানে-বামে সালাম ফিরিয়ে নামাজ শেষ করুন।</div>
+</div>
+
+<div class="card" id="dua">
+<h2>🤲 দোয়া</h2>
+<p><b>খাওয়ার আগে:</b> বিসমিল্লাহি ওয়া আলা বারাকাতিল্লাহ<br><b>ঘুমের আগে:</b> আল্লাহুম্মা বিসমিকা আমুতু ওয়া আহইয়া<br><b>মা-বাবার জন্য:</b> রাব্বির হামহুমা কামা রাব্বায়ানি সাগিরা</p>
+</div>
+
+<div class="card" style="text-align:center">
+<h2>📿 তসবিহ কাউন্টার</h2>
+<p style="font-size:40px" id="count">0</p>
+<button onclick="document.getElementById('count').innerText = parseInt(document.getElementById('count').innerText)+1">সুবহানাল্লাহ - টিপ দিন</button>
+<br><br><button onclick="document.getElementById('count').innerText=0">রিসেট</button>
+</div>
+<script>
+function tick(){let d=new Date();document.getElementById('clock').innerText=d.toLocaleTimeString('bn-BD')+" | "+d.toLocaleDateString('bn-BD');}
+setInterval(tick,1000);tick();
+</script>
+</body>
+</html>
